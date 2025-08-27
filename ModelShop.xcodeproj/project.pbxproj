@@ -1,0 +1,547 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6E0CCB611EEF830100644971 /* MGViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6E0CCB601EEF830100644971 /* MGViewController.m */; };
+		6E0CCB631EEFC73D00644971 /* MG-FAHiNu-02.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E0CCB621EEFC73D00644971 /* MG-FAHiNu-02.png */; };
+		6E0CCB651EEFC7D100644971 /* MG-HYAKU-SHIKI-title.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E0CCB641EEFC7D100644971 /* MG-HYAKU-SHIKI-title.png */; };
+		6E0CCB681EEFC7D900644971 /* MG-HYAKU-SHIKI-back.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E0CCB661EEFC7D900644971 /* MG-HYAKU-SHIKI-back.png */; };
+		6E0CCB691EEFC7D900644971 /* MG-HYAKU-SHIKI-front.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E0CCB671EEFC7D900644971 /* MG-HYAKU-SHIKI-front.png */; };
+		6E19A4191F0C751700315E0B /* spiderman.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E19A4181F0C751700315E0B /* spiderman.png */; };
+		6E1D220D1EF0DDD100E43590 /* HiNuViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6E1D220C1EF0DDD100E43590 /* HiNuViewController.m */; };
+		6E2CDB6E1EEEC17B0071C3C7 /* HG.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E2CDB6B1EEEC17B0071C3C7 /* HG.png */; };
+		6E2CDB6F1EEEC17B0071C3C7 /* RG.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E2CDB6C1EEEC17B0071C3C7 /* RG.png */; };
+		6E2CDB701EEEC17B0071C3C7 /* MG.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E2CDB6D1EEEC17B0071C3C7 /* MG.png */; };
+		6E2CDB721EEEC2550071C3C7 /* RE.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E2CDB711EEEC2550071C3C7 /* RE.png */; };
+		6E51A5A11EEC1FCD00614A11 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 6E51A5A01EEC1FCD00614A11 /* main.m */; };
+		6E51A5A41EEC1FCD00614A11 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 6E51A5A31EEC1FCD00614A11 /* AppDelegate.m */; };
+		6E51A5A71EEC1FCD00614A11 /* HomePageController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6E51A5A61EEC1FCD00614A11 /* HomePageController.m */; };
+		6E51A5AA1EEC1FCD00614A11 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 6E51A5A81EEC1FCD00614A11 /* Main.storyboard */; };
+		6E51A5AC1EEC1FCD00614A11 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6E51A5AB1EEC1FCD00614A11 /* Assets.xcassets */; };
+		6E51A5AF1EEC1FCD00614A11 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 6E51A5AD1EEC1FCD00614A11 /* LaunchScreen.storyboard */; };
+		6E51A5C81EEC203900614A11 /* HG-AN01-1.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E51A5C21EEC203900614A11 /* HG-AN01-1.png */; };
+		6E51A5C91EEC203900614A11 /* HG-AN01-2.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E51A5C31EEC203900614A11 /* HG-AN01-2.png */; };
+		6E51A5CA1EEC203900614A11 /* HG-AN01-3.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E51A5C41EEC203900614A11 /* HG-AN01-3.png */; };
+		6E51A5CB1EEC203900614A11 /* HG-AN01-4.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E51A5C51EEC203900614A11 /* HG-AN01-4.png */; };
+		6E51A5CC1EEC203900614A11 /* HG-AN01-back.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E51A5C61EEC203900614A11 /* HG-AN01-back.png */; };
+		6E51A5CD1EEC203900614A11 /* HG-AN01-front.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E51A5C71EEC203900614A11 /* HG-AN01-front.png */; };
+		6E51A5D31EEC204400614A11 /* MG-FAHiNu-01.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E51A5CE1EEC204400614A11 /* MG-FAHiNu-01.png */; };
+		6E51A5D41EEC204400614A11 /* MG-FAHiNu-back.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E51A5CF1EEC204400614A11 /* MG-FAHiNu-back.png */; };
+		6E51A5D51EEC204400614A11 /* MG-FAHiNu-front.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E51A5D01EEC204400614A11 /* MG-FAHiNu-front.png */; };
+		6E51A5D61EEC204400614A11 /* FAHiNuGundam.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E51A5D11EEC204400614A11 /* FAHiNuGundam.png */; };
+		6E51A5D71EEC204400614A11 /* gundamicon.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E51A5D21EEC204400614A11 /* gundamicon.png */; };
+		6E51A5D91EEC205300614A11 /* TwilightAxis.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E51A5D81EEC205300614A11 /* TwilightAxis.png */; };
+		6E51A5DC1EEC226900614A11 /* AN01ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6E51A5DB1EEC226900614A11 /* AN01ViewController.m */; };
+		6EFD55E01F0C87CB00694507 /* HGViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6EFD55DF1F0C87CB00694507 /* HGViewController.m */; };
+		6EFD55E61F0C8BB100694507 /* spiderman-front.png in Resources */ = {isa = PBXBuildFile; fileRef = 6EFD55E11F0C8BB100694507 /* spiderman-front.png */; };
+		6EFD55E71F0C8BB100694507 /* spiderman-01.png in Resources */ = {isa = PBXBuildFile; fileRef = 6EFD55E21F0C8BB100694507 /* spiderman-01.png */; };
+		6EFD55E81F0C8BB100694507 /* spiderman-02.png in Resources */ = {isa = PBXBuildFile; fileRef = 6EFD55E31F0C8BB100694507 /* spiderman-02.png */; };
+		6EFD55E91F0C8BB100694507 /* spiderman-04.png in Resources */ = {isa = PBXBuildFile; fileRef = 6EFD55E41F0C8BB100694507 /* spiderman-04.png */; };
+		6EFD55EA1F0C8BB100694507 /* spiderman-back.png in Resources */ = {isa = PBXBuildFile; fileRef = 6EFD55E51F0C8BB100694507 /* spiderman-back.png */; };
+		6EFD55EC1F0C8BB900694507 /* spiderman-05.png in Resources */ = {isa = PBXBuildFile; fileRef = 6EFD55EB1F0C8BB900694507 /* spiderman-05.png */; };
+		6EFD55EE1F0C8BC100694507 /* spiderman-03.png in Resources */ = {isa = PBXBuildFile; fileRef = 6EFD55ED1F0C8BC100694507 /* spiderman-03.png */; };
+		6EFD55F11F0C8CAF00694507 /* SpidermanViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6EFD55F01F0C8CAF00694507 /* SpidermanViewController.m */; };
+		6EFD55F31F0C911800694507 /* GOODSMILE.png in Resources */ = {isa = PBXBuildFile; fileRef = 6EFD55F21F0C911800694507 /* GOODSMILE.png */; };
+		6EFD55F91F0CC49B00694507 /* MyUITableViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6EFD55F61F0CC49B00694507 /* MyUITableViewController.m */; };
+		6EFD55FA1F0CC49B00694507 /* MyUITabelViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 6EFD55F81F0CC49B00694507 /* MyUITabelViewCell.m */; };
+		6EFD55FD1F0CC57800694507 /* DetailViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6EFD55FC1F0CC57800694507 /* DetailViewController.m */; };
+		6EFD56001F0CD39E00694507 /* HYAKU-SHIKIViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6EFD55FF1F0CD39E00694507 /* HYAKU-SHIKIViewController.m */; };
+		6EFD56071F0CD73A00694507 /* BYARLANT-ISOLDE-back.png in Resources */ = {isa = PBXBuildFile; fileRef = 6EFD56011F0CD73A00694507 /* BYARLANT-ISOLDE-back.png */; };
+		6EFD56081F0CD73A00694507 /* BYARLANT-ISOLDE-01.png in Resources */ = {isa = PBXBuildFile; fileRef = 6EFD56021F0CD73A00694507 /* BYARLANT-ISOLDE-01.png */; };
+		6EFD56091F0CD73A00694507 /* BYARLANT-ISOLDE-02.png in Resources */ = {isa = PBXBuildFile; fileRef = 6EFD56031F0CD73A00694507 /* BYARLANT-ISOLDE-02.png */; };
+		6EFD560A1F0CD73A00694507 /* BYARLANT-ISOLDE-03.png in Resources */ = {isa = PBXBuildFile; fileRef = 6EFD56041F0CD73A00694507 /* BYARLANT-ISOLDE-03.png */; };
+		6EFD560B1F0CD73A00694507 /* BYARLANTandGundamAN01.png in Resources */ = {isa = PBXBuildFile; fileRef = 6EFD56051F0CD73A00694507 /* BYARLANTandGundamAN01.png */; };
+		6EFD560E1F0CD75C00694507 /* BYARLANT-ISOLDE-front.png in Resources */ = {isa = PBXBuildFile; fileRef = 6EFD560D1F0CD75C00694507 /* BYARLANT-ISOLDE-front.png */; };
+		6EFD56111F0CD97000694507 /* BYARLANT-ISOLDEViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6EFD56101F0CD97000694507 /* BYARLANT-ISOLDEViewController.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		6E0CCB5F1EEF830100644971 /* MGViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MGViewController.h; sourceTree = "<group>"; };
+		6E0CCB601EEF830100644971 /* MGViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MGViewController.m; sourceTree = "<group>"; };
+		6E0CCB621EEFC73D00644971 /* MG-FAHiNu-02.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "MG-FAHiNu-02.png"; sourceTree = "<group>"; };
+		6E0CCB641EEFC7D100644971 /* MG-HYAKU-SHIKI-title.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "MG-HYAKU-SHIKI-title.png"; sourceTree = "<group>"; };
+		6E0CCB661EEFC7D900644971 /* MG-HYAKU-SHIKI-back.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "MG-HYAKU-SHIKI-back.png"; sourceTree = "<group>"; };
+		6E0CCB671EEFC7D900644971 /* MG-HYAKU-SHIKI-front.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "MG-HYAKU-SHIKI-front.png"; sourceTree = "<group>"; };
+		6E19A4181F0C751700315E0B /* spiderman.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = spiderman.png; sourceTree = "<group>"; };
+		6E1D220B1EF0DDD100E43590 /* HiNuViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = HiNuViewController.h; path = ../HiNuViewController.h; sourceTree = "<group>"; };
+		6E1D220C1EF0DDD100E43590 /* HiNuViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = HiNuViewController.m; path = ../HiNuViewController.m; sourceTree = "<group>"; };
+		6E2CDB6B1EEEC17B0071C3C7 /* HG.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = HG.png; sourceTree = "<group>"; };
+		6E2CDB6C1EEEC17B0071C3C7 /* RG.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = RG.png; sourceTree = "<group>"; };
+		6E2CDB6D1EEEC17B0071C3C7 /* MG.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = MG.png; sourceTree = "<group>"; };
+		6E2CDB711EEEC2550071C3C7 /* RE.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = RE.png; sourceTree = "<group>"; };
+		6E51A59C1EEC1FCD00614A11 /* ModelShop.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ModelShop.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E51A5A01EEC1FCD00614A11 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		6E51A5A21EEC1FCD00614A11 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		6E51A5A31EEC1FCD00614A11 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		6E51A5A51EEC1FCD00614A11 /* HomePageController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = HomePageController.h; sourceTree = "<group>"; };
+		6E51A5A61EEC1FCD00614A11 /* HomePageController.m */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 10; lastKnownFileType = sourcecode.c.objc; path = HomePageController.m; sourceTree = "<group>"; tabWidth = 10; };
+		6E51A5A91EEC1FCD00614A11 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		6E51A5AB1EEC1FCD00614A11 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6E51A5AE1EEC1FCD00614A11 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		6E51A5B01EEC1FCD00614A11 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		6E51A5C21EEC203900614A11 /* HG-AN01-1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "HG-AN01-1.png"; sourceTree = "<group>"; };
+		6E51A5C31EEC203900614A11 /* HG-AN01-2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "HG-AN01-2.png"; sourceTree = "<group>"; };
+		6E51A5C41EEC203900614A11 /* HG-AN01-3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "HG-AN01-3.png"; sourceTree = "<group>"; };
+		6E51A5C51EEC203900614A11 /* HG-AN01-4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "HG-AN01-4.png"; sourceTree = "<group>"; };
+		6E51A5C61EEC203900614A11 /* HG-AN01-back.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "HG-AN01-back.png"; sourceTree = "<group>"; };
+		6E51A5C71EEC203900614A11 /* HG-AN01-front.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "HG-AN01-front.png"; sourceTree = "<group>"; };
+		6E51A5CE1EEC204400614A11 /* MG-FAHiNu-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "MG-FAHiNu-01.png"; sourceTree = "<group>"; };
+		6E51A5CF1EEC204400614A11 /* MG-FAHiNu-back.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "MG-FAHiNu-back.png"; sourceTree = "<group>"; };
+		6E51A5D01EEC204400614A11 /* MG-FAHiNu-front.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "MG-FAHiNu-front.png"; sourceTree = "<group>"; };
+		6E51A5D11EEC204400614A11 /* FAHiNuGundam.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = FAHiNuGundam.png; sourceTree = "<group>"; };
+		6E51A5D21EEC204400614A11 /* gundamicon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = gundamicon.png; sourceTree = "<group>"; };
+		6E51A5D81EEC205300614A11 /* TwilightAxis.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = TwilightAxis.png; sourceTree = "<group>"; };
+		6E51A5DA1EEC226900614A11 /* AN01ViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AN01ViewController.h; sourceTree = "<group>"; };
+		6E51A5DB1EEC226900614A11 /* AN01ViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AN01ViewController.m; sourceTree = "<group>"; };
+		6EFD55DE1F0C87CB00694507 /* HGViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = HGViewController.h; path = ../HGViewController.h; sourceTree = "<group>"; };
+		6EFD55DF1F0C87CB00694507 /* HGViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = HGViewController.m; path = ../HGViewController.m; sourceTree = "<group>"; };
+		6EFD55E11F0C8BB100694507 /* spiderman-front.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "spiderman-front.png"; sourceTree = "<group>"; };
+		6EFD55E21F0C8BB100694507 /* spiderman-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "spiderman-01.png"; sourceTree = "<group>"; };
+		6EFD55E31F0C8BB100694507 /* spiderman-02.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "spiderman-02.png"; sourceTree = "<group>"; };
+		6EFD55E41F0C8BB100694507 /* spiderman-04.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "spiderman-04.png"; sourceTree = "<group>"; };
+		6EFD55E51F0C8BB100694507 /* spiderman-back.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "spiderman-back.png"; sourceTree = "<group>"; };
+		6EFD55EB1F0C8BB900694507 /* spiderman-05.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "spiderman-05.png"; sourceTree = "<group>"; };
+		6EFD55ED1F0C8BC100694507 /* spiderman-03.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "spiderman-03.png"; sourceTree = "<group>"; };
+		6EFD55EF1F0C8CAF00694507 /* SpidermanViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = SpidermanViewController.h; path = ../SpidermanViewController.h; sourceTree = "<group>"; };
+		6EFD55F01F0C8CAF00694507 /* SpidermanViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = SpidermanViewController.m; path = ../SpidermanViewController.m; sourceTree = "<group>"; };
+		6EFD55F21F0C911800694507 /* GOODSMILE.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = GOODSMILE.png; sourceTree = "<group>"; };
+		6EFD55F51F0CC49B00694507 /* MyUITableViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MyUITableViewController.h; sourceTree = "<group>"; };
+		6EFD55F61F0CC49B00694507 /* MyUITableViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MyUITableViewController.m; sourceTree = "<group>"; };
+		6EFD55F71F0CC49B00694507 /* MyUITabelViewCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MyUITabelViewCell.h; sourceTree = "<group>"; };
+		6EFD55F81F0CC49B00694507 /* MyUITabelViewCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MyUITabelViewCell.m; sourceTree = "<group>"; };
+		6EFD55FB1F0CC57800694507 /* DetailViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DetailViewController.h; sourceTree = "<group>"; };
+		6EFD55FC1F0CC57800694507 /* DetailViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DetailViewController.m; sourceTree = "<group>"; };
+		6EFD55FE1F0CD39E00694507 /* HYAKU-SHIKIViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "HYAKU-SHIKIViewController.h"; sourceTree = "<group>"; };
+		6EFD55FF1F0CD39E00694507 /* HYAKU-SHIKIViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "HYAKU-SHIKIViewController.m"; sourceTree = "<group>"; };
+		6EFD56011F0CD73A00694507 /* BYARLANT-ISOLDE-back.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BYARLANT-ISOLDE-back.png"; sourceTree = "<group>"; };
+		6EFD56021F0CD73A00694507 /* BYARLANT-ISOLDE-01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BYARLANT-ISOLDE-01.png"; sourceTree = "<group>"; };
+		6EFD56031F0CD73A00694507 /* BYARLANT-ISOLDE-02.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BYARLANT-ISOLDE-02.png"; sourceTree = "<group>"; };
+		6EFD56041F0CD73A00694507 /* BYARLANT-ISOLDE-03.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BYARLANT-ISOLDE-03.png"; sourceTree = "<group>"; };
+		6EFD56051F0CD73A00694507 /* BYARLANTandGundamAN01.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = BYARLANTandGundamAN01.png; sourceTree = "<group>"; };
+		6EFD560D1F0CD75C00694507 /* BYARLANT-ISOLDE-front.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "BYARLANT-ISOLDE-front.png"; sourceTree = "<group>"; };
+		6EFD560F1F0CD97000694507 /* BYARLANT-ISOLDEViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = "BYARLANT-ISOLDEViewController.h"; path = "../BYARLANT-ISOLDEViewController.h"; sourceTree = "<group>"; };
+		6EFD56101F0CD97000694507 /* BYARLANT-ISOLDEViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "BYARLANT-ISOLDEViewController.m"; path = "../BYARLANT-ISOLDEViewController.m"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6E51A5991EEC1FCD00614A11 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6E0CCB6A1EEFC8E800644971 /* HomePage */ = {
+			isa = PBXGroup;
+			children = (
+				6E51A5A51EEC1FCD00614A11 /* HomePageController.h */,
+				6E51A5A61EEC1FCD00614A11 /* HomePageController.m */,
+			);
+			name = HomePage;
+			sourceTree = "<group>";
+		};
+		6E0CCB6B1EEFC90E00644971 /* HG */ = {
+			isa = PBXGroup;
+			children = (
+				6EFD55DE1F0C87CB00694507 /* HGViewController.h */,
+				6EFD55DF1F0C87CB00694507 /* HGViewController.m */,
+				6E51A5DA1EEC226900614A11 /* AN01ViewController.h */,
+				6E51A5DB1EEC226900614A11 /* AN01ViewController.m */,
+				6EFD560F1F0CD97000694507 /* BYARLANT-ISOLDEViewController.h */,
+				6EFD56101F0CD97000694507 /* BYARLANT-ISOLDEViewController.m */,
+			);
+			name = HG;
+			sourceTree = "<group>";
+		};
+		6E0CCB6C1EEFC96500644971 /* MG */ = {
+			isa = PBXGroup;
+			children = (
+				6E0CCB5F1EEF830100644971 /* MGViewController.h */,
+				6E0CCB601EEF830100644971 /* MGViewController.m */,
+				6E1D220B1EF0DDD100E43590 /* HiNuViewController.h */,
+				6E1D220C1EF0DDD100E43590 /* HiNuViewController.m */,
+				6EFD55FE1F0CD39E00694507 /* HYAKU-SHIKIViewController.h */,
+				6EFD55FF1F0CD39E00694507 /* HYAKU-SHIKIViewController.m */,
+			);
+			name = MG;
+			sourceTree = "<group>";
+		};
+		6E51A5931EEC1FCD00614A11 = {
+			isa = PBXGroup;
+			children = (
+				6E51A59E1EEC1FCD00614A11 /* ModelShop */,
+				6E51A59D1EEC1FCD00614A11 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6E51A59D1EEC1FCD00614A11 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6E51A59C1EEC1FCD00614A11 /* ModelShop.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6E51A59E1EEC1FCD00614A11 /* ModelShop */ = {
+			isa = PBXGroup;
+			children = (
+				6EFD55F41F0C913A00694507 /* GOODSMILE */,
+				6E0CCB6C1EEFC96500644971 /* MG */,
+				6E0CCB6B1EEFC90E00644971 /* HG */,
+				6E0CCB6A1EEFC8E800644971 /* HomePage */,
+				6EFD55F51F0CC49B00694507 /* MyUITableViewController.h */,
+				6EFD55F61F0CC49B00694507 /* MyUITableViewController.m */,
+				6EFD55F71F0CC49B00694507 /* MyUITabelViewCell.h */,
+				6EFD55F81F0CC49B00694507 /* MyUITabelViewCell.m */,
+				6EFD55FB1F0CC57800694507 /* DetailViewController.h */,
+				6EFD55FC1F0CC57800694507 /* DetailViewController.m */,
+				6E51A5A81EEC1FCD00614A11 /* Main.storyboard */,
+				6E51A5A21EEC1FCD00614A11 /* AppDelegate.h */,
+				6E51A5A31EEC1FCD00614A11 /* AppDelegate.m */,
+				6E51A5AB1EEC1FCD00614A11 /* Assets.xcassets */,
+				6E51A5AD1EEC1FCD00614A11 /* LaunchScreen.storyboard */,
+				6E51A5B01EEC1FCD00614A11 /* Info.plist */,
+				6E51A59F1EEC1FCD00614A11 /* Supporting Files */,
+			);
+			path = ModelShop;
+			sourceTree = "<group>";
+		};
+		6E51A59F1EEC1FCD00614A11 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				6EFD55F21F0C911800694507 /* GOODSMILE.png */,
+				6E19A4181F0C751700315E0B /* spiderman.png */,
+				6EFD55E11F0C8BB100694507 /* spiderman-front.png */,
+				6EFD55E21F0C8BB100694507 /* spiderman-01.png */,
+				6EFD55E31F0C8BB100694507 /* spiderman-02.png */,
+				6EFD55ED1F0C8BC100694507 /* spiderman-03.png */,
+				6EFD55E41F0C8BB100694507 /* spiderman-04.png */,
+				6EFD55EB1F0C8BB900694507 /* spiderman-05.png */,
+				6EFD55E51F0C8BB100694507 /* spiderman-back.png */,
+				6E2CDB6B1EEEC17B0071C3C7 /* HG.png */,
+				6E2CDB6C1EEEC17B0071C3C7 /* RG.png */,
+				6E2CDB6D1EEEC17B0071C3C7 /* MG.png */,
+				6E2CDB711EEEC2550071C3C7 /* RE.png */,
+				6E51A5C21EEC203900614A11 /* HG-AN01-1.png */,
+				6E51A5C31EEC203900614A11 /* HG-AN01-2.png */,
+				6E51A5C41EEC203900614A11 /* HG-AN01-3.png */,
+				6E51A5C51EEC203900614A11 /* HG-AN01-4.png */,
+				6E51A5C61EEC203900614A11 /* HG-AN01-back.png */,
+				6E51A5C71EEC203900614A11 /* HG-AN01-front.png */,
+				6EFD560D1F0CD75C00694507 /* BYARLANT-ISOLDE-front.png */,
+				6EFD56011F0CD73A00694507 /* BYARLANT-ISOLDE-back.png */,
+				6EFD56021F0CD73A00694507 /* BYARLANT-ISOLDE-01.png */,
+				6EFD56031F0CD73A00694507 /* BYARLANT-ISOLDE-02.png */,
+				6EFD56041F0CD73A00694507 /* BYARLANT-ISOLDE-03.png */,
+				6EFD56051F0CD73A00694507 /* BYARLANTandGundamAN01.png */,
+				6E0CCB621EEFC73D00644971 /* MG-FAHiNu-02.png */,
+				6E51A5CE1EEC204400614A11 /* MG-FAHiNu-01.png */,
+				6E51A5CF1EEC204400614A11 /* MG-FAHiNu-back.png */,
+				6E51A5D01EEC204400614A11 /* MG-FAHiNu-front.png */,
+				6E51A5D11EEC204400614A11 /* FAHiNuGundam.png */,
+				6E0CCB661EEFC7D900644971 /* MG-HYAKU-SHIKI-back.png */,
+				6E0CCB671EEFC7D900644971 /* MG-HYAKU-SHIKI-front.png */,
+				6E0CCB641EEFC7D100644971 /* MG-HYAKU-SHIKI-title.png */,
+				6E51A5D21EEC204400614A11 /* gundamicon.png */,
+				6E51A5D81EEC205300614A11 /* TwilightAxis.png */,
+				6E51A5A01EEC1FCD00614A11 /* main.m */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		6EFD55F41F0C913A00694507 /* GOODSMILE */ = {
+			isa = PBXGroup;
+			children = (
+				6EFD55EF1F0C8CAF00694507 /* SpidermanViewController.h */,
+				6EFD55F01F0C8CAF00694507 /* SpidermanViewController.m */,
+			);
+			name = GOODSMILE;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6E51A59B1EEC1FCD00614A11 /* ModelShop */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6E51A5B31EEC1FCD00614A11 /* Build configuration list for PBXNativeTarget "ModelShop" */;
+			buildPhases = (
+				6E51A5981EEC1FCD00614A11 /* Sources */,
+				6E51A5991EEC1FCD00614A11 /* Frameworks */,
+				6E51A59A1EEC1FCD00614A11 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ModelShop;
+			productName = ModelShop;
+			productReference = 6E51A59C1EEC1FCD00614A11 /* ModelShop.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6E51A5941EEC1FCD00614A11 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0810;
+				ORGANIZATIONNAME = "Alex Yiu";
+				TargetAttributes = {
+					6E51A59B1EEC1FCD00614A11 = {
+						CreatedOnToolsVersion = 8.1;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 6E51A5971EEC1FCD00614A11 /* Build configuration list for PBXProject "ModelShop" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6E51A5931EEC1FCD00614A11;
+			productRefGroup = 6E51A59D1EEC1FCD00614A11 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6E51A59B1EEC1FCD00614A11 /* ModelShop */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6E51A59A1EEC1FCD00614A11 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E51A5D51EEC204400614A11 /* MG-FAHiNu-front.png in Resources */,
+				6E51A5AF1EEC1FCD00614A11 /* LaunchScreen.storyboard in Resources */,
+				6EFD55E61F0C8BB100694507 /* spiderman-front.png in Resources */,
+				6EFD56081F0CD73A00694507 /* BYARLANT-ISOLDE-01.png in Resources */,
+				6EFD55F31F0C911800694507 /* GOODSMILE.png in Resources */,
+				6EFD55E91F0C8BB100694507 /* spiderman-04.png in Resources */,
+				6E51A5D41EEC204400614A11 /* MG-FAHiNu-back.png in Resources */,
+				6E51A5CD1EEC203900614A11 /* HG-AN01-front.png in Resources */,
+				6E51A5AC1EEC1FCD00614A11 /* Assets.xcassets in Resources */,
+				6E51A5C91EEC203900614A11 /* HG-AN01-2.png in Resources */,
+				6E51A5D71EEC204400614A11 /* gundamicon.png in Resources */,
+				6EFD560A1F0CD73A00694507 /* BYARLANT-ISOLDE-03.png in Resources */,
+				6E51A5CA1EEC203900614A11 /* HG-AN01-3.png in Resources */,
+				6E2CDB6E1EEEC17B0071C3C7 /* HG.png in Resources */,
+				6E51A5D31EEC204400614A11 /* MG-FAHiNu-01.png in Resources */,
+				6EFD55EC1F0C8BB900694507 /* spiderman-05.png in Resources */,
+				6EFD560E1F0CD75C00694507 /* BYARLANT-ISOLDE-front.png in Resources */,
+				6E51A5AA1EEC1FCD00614A11 /* Main.storyboard in Resources */,
+				6E19A4191F0C751700315E0B /* spiderman.png in Resources */,
+				6EFD55EE1F0C8BC100694507 /* spiderman-03.png in Resources */,
+				6EFD56091F0CD73A00694507 /* BYARLANT-ISOLDE-02.png in Resources */,
+				6E51A5CB1EEC203900614A11 /* HG-AN01-4.png in Resources */,
+				6E2CDB721EEEC2550071C3C7 /* RE.png in Resources */,
+				6E51A5CC1EEC203900614A11 /* HG-AN01-back.png in Resources */,
+				6EFD560B1F0CD73A00694507 /* BYARLANTandGundamAN01.png in Resources */,
+				6E0CCB691EEFC7D900644971 /* MG-HYAKU-SHIKI-front.png in Resources */,
+				6E2CDB701EEEC17B0071C3C7 /* MG.png in Resources */,
+				6EFD55E81F0C8BB100694507 /* spiderman-02.png in Resources */,
+				6EFD55E71F0C8BB100694507 /* spiderman-01.png in Resources */,
+				6E0CCB651EEFC7D100644971 /* MG-HYAKU-SHIKI-title.png in Resources */,
+				6E51A5D91EEC205300614A11 /* TwilightAxis.png in Resources */,
+				6E51A5C81EEC203900614A11 /* HG-AN01-1.png in Resources */,
+				6E51A5D61EEC204400614A11 /* FAHiNuGundam.png in Resources */,
+				6E0CCB631EEFC73D00644971 /* MG-FAHiNu-02.png in Resources */,
+				6EFD55EA1F0C8BB100694507 /* spiderman-back.png in Resources */,
+				6EFD56071F0CD73A00694507 /* BYARLANT-ISOLDE-back.png in Resources */,
+				6E0CCB681EEFC7D900644971 /* MG-HYAKU-SHIKI-back.png in Resources */,
+				6E2CDB6F1EEEC17B0071C3C7 /* RG.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6E51A5981EEC1FCD00614A11 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E1D220D1EF0DDD100E43590 /* HiNuViewController.m in Sources */,
+				6EFD55F11F0C8CAF00694507 /* SpidermanViewController.m in Sources */,
+				6E51A5A71EEC1FCD00614A11 /* HomePageController.m in Sources */,
+				6EFD56111F0CD97000694507 /* BYARLANT-ISOLDEViewController.m in Sources */,
+				6E51A5A41EEC1FCD00614A11 /* AppDelegate.m in Sources */,
+				6E51A5DC1EEC226900614A11 /* AN01ViewController.m in Sources */,
+				6EFD55E01F0C87CB00694507 /* HGViewController.m in Sources */,
+				6E51A5A11EEC1FCD00614A11 /* main.m in Sources */,
+				6EFD55FD1F0CC57800694507 /* DetailViewController.m in Sources */,
+				6EFD56001F0CD39E00694507 /* HYAKU-SHIKIViewController.m in Sources */,
+				6EFD55F91F0CC49B00694507 /* MyUITableViewController.m in Sources */,
+				6E0CCB611EEF830100644971 /* MGViewController.m in Sources */,
+				6EFD55FA1F0CC49B00694507 /* MyUITabelViewCell.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		6E51A5A81EEC1FCD00614A11 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6E51A5A91EEC1FCD00614A11 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		6E51A5AD1EEC1FCD00614A11 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6E51A5AE1EEC1FCD00614A11 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6E51A5B11EEC1FCD00614A11 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_SUSPICIOUS_MOVES = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.1;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		6E51A5B21EEC1FCD00614A11 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_SUSPICIOUS_MOVES = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6E51A5B41EEC1FCD00614A11 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = ModelShop/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = HKIVE.ModelShop;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		6E51A5B51EEC1FCD00614A11 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = ModelShop/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = HKIVE.ModelShop;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6E51A5971EEC1FCD00614A11 /* Build configuration list for PBXProject "ModelShop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E51A5B11EEC1FCD00614A11 /* Debug */,
+				6E51A5B21EEC1FCD00614A11 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6E51A5B31EEC1FCD00614A11 /* Build configuration list for PBXNativeTarget "ModelShop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E51A5B41EEC1FCD00614A11 /* Debug */,
+				6E51A5B51EEC1FCD00614A11 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6E51A5941EEC1FCD00614A11 /* Project object */;
+}

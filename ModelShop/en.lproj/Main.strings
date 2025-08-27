@@ -1,0 +1,114 @@
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "0Zx-vA-lhd"; */
+"0Zx-vA-lhd.text" = "Label";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "25n-wH-M3L"; */
+"25n-wH-M3L.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Hi-ν Gundam joins the MG lineup in Ver.Ka. Under the supervision of Hajime Katoki, a mechanic designer, it appears with a brand-new figure."; ObjectID = "2Z5-lA-gpa"; */
+"2Z5-lA-gpa.text" = "Hi-ν Gundam joins the MG lineup in Ver.Ka. Under the supervision of Hajime Katoki, a mechanic designer, it appears with a brand-new figure.";
+
+/* Class = "UINavigationItem"; title = "Home"; ObjectID = "4YJ-xQ-eBP"; */
+"4YJ-xQ-eBP.title" = "Home";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "5uc-Pz-ube"; */
+"5uc-Pz-ube.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "86Q-67-PIg"; */
+"86Q-67-PIg.text" = "Label";
+
+/* Class = "UITextView"; text = "MG 1/100 MSN-0100                  HYAKU-SHIKI Ver.2.0"; ObjectID = "8lZ-2R-10t"; */
+"8lZ-2R-10t.text" = "MG 1/100 MSN-0100                  HYAKU-SHIKI Ver.2.0";
+
+/* Class = "UINavigationItem"; title = "GundamAN01"; ObjectID = "AGm-uu-gnT"; */
+"AGm-uu-gnT.title" = "GundamAN01";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "C9V-Nh-HlS"; */
+"C9V-Nh-HlS.normalTitle" = "Button";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "H5p-Uv-iym"; */
+"H5p-Uv-iym.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "The price:"; ObjectID = "Ikt-pk-awH"; */
+"Ikt-pk-awH.text" = "The price:";
+
+/* Class = "UILabel"; text = "iModelshop"; ObjectID = "M7W-vm-DIm"; */
+"M7W-vm-DIm.text" = "iModelshop";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "OBW-Vw-ccZ"; */
+"OBW-Vw-ccZ.normalTitle" = "Button";
+
+/* Class = "UINavigationItem"; title = "FA-Hi-NuGundam"; ObjectID = "OaN-14-2Vc"; */
+"OaN-14-2Vc.title" = "FA-Hi-NuGundam";
+
+/* Class = "UIBarButtonItem"; title = "Back"; ObjectID = "PZe-7w-IeN"; */
+"PZe-7w-IeN.title" = "Back";
+
+/* Class = "UILabel"; text = "iModelshop"; ObjectID = "Pir-1C-CQD"; */
+"Pir-1C-CQD.text" = "iModelshop";
+
+/* Class = "UIButton"; normalTitle = "Buy"; ObjectID = "R1y-6L-Gwl"; */
+"R1y-6L-Gwl.normalTitle" = "Buy";
+
+/* Class = "UILabel"; text = "has been bounght!"; ObjectID = "XiY-bJ-04L"; */
+"XiY-bJ-04L.text" = "has been bounght!";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "YtU-Gy-uy0"; */
+"YtU-Gy-uy0.normalTitle" = "Button";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "bMf-zA-m78"; */
+"bMf-zA-m78.normalTitle" = "Button";
+
+/* Class = "UITextView"; text = "MG 1/100 FA 93 ν2HWS                      Hi-ν Gundam Ver.Ka"; ObjectID = "cbF-e6-hx1"; */
+"cbF-e6-hx1.text" = "MG 1/100 FA 93 ν2HWS                      Hi-ν Gundam Ver.Ka";
+
+/* Class = "UILabel"; text = "iModelshop"; ObjectID = "cet-0T-ap3"; */
+"cet-0T-ap3.text" = "iModelshop";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "dLb-wy-W0G"; */
+"dLb-wy-W0G.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "HG RX 78AN01"; ObjectID = "do2-sI-8el"; */
+"do2-sI-8el.text" = "HG RX 78AN01";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "hJZ-2b-8Ue"; */
+"hJZ-2b-8Ue.text" = "Label";
+
+/* Class = "UILabel"; text = "MG FA 93 ν2HWS "; ObjectID = "hWO-sj-goy"; */
+"hWO-sj-goy.text" = "MG FA 93 ν2HWS ";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "ji2-6F-V4h"; */
+"ji2-6F-V4h.normalTitle" = "Button";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "k6I-Bp-PWY"; */
+"k6I-Bp-PWY.normalTitle" = "Button";
+
+/* Class = "UINavigationItem"; title = "Shopping Cart"; ObjectID = "lhZ-dZ-r4u"; */
+"lhZ-dZ-r4u.title" = "Shopping Cart";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "m61-2K-rbJ"; */
+"m61-2K-rbJ.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Figure"; ObjectID = "mtn-N8-OGb"; */
+"mtn-N8-OGb.text" = "Figure";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "ndr-Xj-bPj"; */
+"ndr-Xj-bPj.text" = "Label";
+
+/* Class = "UIButton"; normalTitle = "Buy"; ObjectID = "qkS-Ui-UJg"; */
+"qkS-Ui-UJg.normalTitle" = "Buy";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "qoy-YY-O7J"; */
+"qoy-YY-O7J.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Gunpla"; ObjectID = "san-yT-KRd"; */
+"san-yT-KRd.text" = "Gunpla";
+
+/* Class = "UIButton"; normalTitle = "log     in"; ObjectID = "skc-Db-5dw"; */
+"skc-Db-5dw.normalTitle" = "log     in";
+
+/* Class = "UILabel"; text = "All its exterior armor parts, including its haracteristically designed head and backpack, has been recreated with all-new part!"; ObjectID = "xOn-RN-HrK"; */
+"xOn-RN-HrK.text" = "All its exterior armor parts, including its haracteristically designed head and backpack, has been recreated with all-new part!";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "xan-N6-FVe"; */
+"xan-N6-FVe.normalTitle" = "Button";
